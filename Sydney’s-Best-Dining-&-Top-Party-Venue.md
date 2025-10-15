@@ -1,5 +1,3 @@
-# Sydney’s Best Dining & Top Party Venue
-
 Sydney, Australia’s sparkling harbour city, is not just known for its stunning skyline and iconic landmarks—it’s also a world-class destination for food lovers and partygoers. Whether you’re looking to savour exquisite cuisine, unwind in stylish surroundings, or celebrate life’s milestones, Sydney’s dining and nightlife scene offers something truly special. From hidden speakeasies to vibrant rooftop lounges, the city is packed with remarkable venues that make every night unforgettable.
 
 ## A City That Celebrates Flavour and Creativity
